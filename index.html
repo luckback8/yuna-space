@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>우주과학 탐험</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <h1>🚀 우주과학 탐험</h1>
+    <nav>
+      <a href="index.html" class="active">홈</a>
+      <a href="solar-system.html">태양계</a>
+      <a href="solar-3d.html">태양계 3D</a>
+      <a href="#topics">우주 이야기</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="planet"></div>
+    <h2>끝없는 <span>우주</span>로 떠나 볼까요?</h2>
+    <p>태양계부터 블랙홀까지, 우주의 비밀을 함께 알아봐요.</p>
+  </section>
+
+  <div class="layout layout-full">
+    <main id="topics">
+      <h2>우주 이야기</h2>
+      <!-- data-quiz="주제" 카드를 누르면 data/home-quiz.csv 의 같은 주제 문제가 팝업으로 나옴 -->
+      <div class="topics">
+        <div class="topic" data-quiz="태양계" data-icon="☀️">
+          <div class="icon">☀️</div>
+          <h3>태양계</h3>
+          <p>태양과 8개의 행성, 그리고 수많은 위성과 소행성이 모여 있는 우리의 우주 동네예요.</p>
+          <a class="more" href="solar-system.html">🪐 태양계 페이지 보기 →</a>
+        </div>
+        <div class="topic">
+          <div class="icon">🌙</div>
+          <h3>달</h3>
+          <p>지구의 하나뿐인 위성이에요. 달의 모양이 바뀌는 건 태양빛을 받는 부분이 달라 보이기 때문이에요.</p>
+        </div>
+        <div class="topic" data-quiz="별" data-icon="⭐">
+          <div class="icon">⭐</div>
+          <h3>별과 별자리</h3>
+          <p>별은 스스로 빛을 내는 천체예요. 밤하늘의 별을 이어 만든 그림이 별자리랍니다.</p>
+        </div>
+        <div class="topic">
+          <div class="icon">🌌</div>
+          <h3>은하</h3>
+          <p>수천억 개의 별이 모인 거대한 무리예요. 우리 태양계는 '우리은하' 안에 있어요.</p>
+        </div>
+        <div class="topic">
+          <div class="icon">🕳️</div>
+          <h3>블랙홀</h3>
+          <p>중력이 너무 강해서 빛조차 빠져나올 수 없는 신비한 천체예요.</p>
+        </div>
+        <div class="topic">
+          <div class="icon">🛰️</div>
+          <h3>우주 탐사</h3>
+          <p>로켓, 인공위성, 우주 정거장으로 사람들은 지금도 우주를 탐험하고 있어요.</p>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <footer>
+    <p>© 2026 우주과학 탐험 홈페이지</p>
+  </footer>
+
+  <script src="js/home-quiz-data.js"></script>
+  <script src="js/quiz-modal.js"></script>
+  <script src="js/home-quiz.js"></script>
+
+</body>
+</html>

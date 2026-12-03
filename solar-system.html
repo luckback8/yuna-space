@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>태양계 · 우주과학 탐험</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <h1><a href="index.html" class="logo">🚀 우주과학 탐험</a></h1>
+    <nav>
+      <a href="index.html">홈</a>
+      <a href="solar-system.html" class="active">태양계</a>
+      <a href="solar-3d.html">태양계 3D</a>
+      <a href="index.html#topics">우주 이야기</a>
+    </nav>
+  </header>
+
+  <section class="hero hero-small">
+    <div class="sun"></div>
+    <h2>우리의 우주 동네, <span>태양계</span></h2>
+    <p>태양을 중심으로 8개의 행성이 돌고 있어요. 하나씩 만나 볼까요?</p>
+    <button type="button" class="start-quiz" id="start-quiz">🚀 태양계 문제 풀기</button>
+  </section>
+
+  <!-- 2,2 레이아웃: 본문만, 카드 2개씩 -->
+  <div class="layout layout-full">
+    <main>
+
+      <!-- 태양: 한 줄 전체 -->
+      <div class="planet-card sun-card" id="sun">
+        <div class="dot" style="--size: 64px; --c1: #fff3b0; --c2: #ffb03b;"></div>
+        <div>
+          <span class="tag">태양계의 중심 · 별</span>
+          <h3>☀️ 태양</h3>
+          <p>태양계의 중심에 있는 별이에요. 태양계 전체 질량의 약 99.8%를 차지할 만큼 커요.</p>
+        </div>
+      </div>
+
+      <!-- 행성 전환 네비게이션 바 -->
+      <nav class="tab-bar" role="tablist" aria-label="행성 종류">
+        <button class="tab active" role="tab" aria-selected="true" data-tab="terrestrial">🌍 지구형 행성</button>
+        <button class="tab" role="tab" aria-selected="false" data-tab="jovian">🪐 목성형 행성</button>
+      </nav>
+
+      <!-- 지구형 행성 -->
+      <section class="tab-panel" id="terrestrial" role="tabpanel">
+        <p class="panel-intro">단단한 암석으로 되어 있고, 크기가 작고 밀도가 커요. 고리가 없고 위성이 적어요.<br>
+          <b>👆 행성 카드를 누르면 문제가 나와요!</b></p>
+        <div class="planets grid-2">
+
+          <div class="planet-card" id="mercury">
+            <div class="dot" style="--size: 22px; --c1: #d9d4cf; --c2: #8c8580;"></div>
+            <div>
+              <span class="tag">1번째 행성</span>
+              <h3>수성</h3>
+              <p>태양에 가장 가깝고 가장 작은 행성이에요. 태양을 한 바퀴 도는 데 약 88일이 걸려요.</p>
+            </div>
+          </div>
+
+          <div class="planet-card" id="venus">
+            <div class="dot" style="--size: 32px; --c1: #fff0c9; --c2: #d9a75f;"></div>
+            <div>
+              <span class="tag">2번째 행성</span>
+              <h3>금성</h3>
+              <p>두꺼운 이산화탄소 대기 때문에 태양계에서 가장 뜨거운 행성이에요. 표면이 약 460℃나 돼요.</p>
+            </div>
+          </div>
+
+          <div class="planet-card" id="earth">
+            <div class="dot" style="--size: 34px; --c1: #a9e0ff; --c2: #2f7fd1;"></div>
+            <div>
+              <span class="tag">3번째 행성</span>
+              <h3>지구</h3>
+              <p>우리가 사는 행성이에요. 생명체가 사는 것으로 알려진 유일한 행성이고, 위성은 달 하나예요.</p>
+            </div>
+          </div>
+
+          <div class="planet-card" id="mars">
+            <div class="dot" style="--size: 26px; --c1: #ffb199; --c2: #c2502d;"></div>
+            <div>
+              <span class="tag">4번째 행성</span>
+              <h3>화성</h3>
+              <p>흙에 녹슨 철 성분이 많아 붉게 보여서 '붉은 행성'이라고 불려요. 위성이 2개 있어요.</p>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- 목성형 행성 -->
+      <section class="tab-panel" id="jovian" role="tabpanel" hidden>
+        <p class="panel-intro">주로 기체로 되어 있고, 크기가 크고 밀도가 작아요. 모두 고리가 있고 위성이 많아요.<br>
+          <b>👆 행성 카드를 누르면 문제가 나와요!</b></p>
+        <div class="planets grid-2">
+
+          <div class="planet-card" id="jupiter">
+            <div class="dot" style="--size: 58px; --c1: #f5dcc0; --c2: #b8794a;"></div>
+            <div>
+              <span class="tag">5번째 행성</span>
+              <h3>목성</h3>
+              <p>태양계에서 가장 큰 행성이에요. 지구보다 큰 거대한 폭풍 '대적점'이 있어요.</p>
+            </div>
+          </div>
+
+          <div class="planet-card" id="saturn">
+            <div class="dot ring" style="--size: 50px; --c1: #fbeac0; --c2: #c9a45c;"></div>
+            <div>
+              <span class="tag">6번째 행성</span>
+              <h3>토성</h3>
+              <p>얼음과 돌 조각으로 된 아름다운 고리를 가진 행성이에요. 밀도가 물보다 낮아요.</p>
+            </div>
+          </div>
+
+          <div class="planet-card" id="uranus">
+            <div class="dot" style="--size: 40px; --c1: #d6fbff; --c2: #5fc4cf;"></div>
+            <div>
+              <span class="tag">7번째 행성</span>
+              <h3>천왕성</h3>
+              <p>자전축이 거의 옆으로 누워 있어서, 굴러가듯이 태양 주위를 돌아요.</p>
+            </div>
+          </div>
+
+          <div class="planet-card" id="neptune">
+            <div class="dot" style="--size: 40px; --c1: #b8c8ff; --c2: #3a4fc4;"></div>
+            <div>
+              <span class="tag">8번째 행성</span>
+              <h3>해왕성</h3>
+              <p>태양에서 가장 먼 행성이에요. 태양계에서 가장 강한 바람이 부는 곳이에요.</p>
+            </div>
+          </div>
+
+        </div>
+      </section>
+    </main>
+
+  </div>
+
+  <footer>
+    <p>© 2026 우주과학 탐험 홈페이지</p>
+  </footer>
+
+  <script src="js/solar-tabs.js"></script>
+  <script src="js/planet-quiz-data.js"></script>
+  <script src="js/quiz-modal.js"></script>
+  <script src="js/planet-quiz.js"></script>
+</body>
+</html>

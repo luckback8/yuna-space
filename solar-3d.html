@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>태양계 3D · 우주과학 탐험</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-3d">
+
+  <header>
+    <h1><a href="index.html" class="logo">🚀 우주과학 탐험</a></h1>
+    <nav>
+      <a href="index.html">홈</a>
+      <a href="solar-system.html">태양계</a>
+      <a href="solar-3d.html" class="active">태양계 3D</a>
+      <a href="index.html#topics">우주 이야기</a>
+    </nav>
+  </header>
+
+  <!-- 3D 우주 공간 (화면을 가득 채움). 3D 그림은 js/solar-3d.js 가 그립니다. -->
+  <div class="space-3d" id="space">
+
+    <!-- 천체 이름표 -->
+    <div class="space-labels" id="space-labels"></div>
+
+    <!-- 왼쪽 위: 천체 고르기 -->
+    <div class="space-panel planet-chips" id="planet-chips" aria-label="천체 고르기"></div>
+
+    <!-- 오른쪽 위: 고른 천체 정보 -->
+    <div class="space-panel info-panel" id="info-panel" hidden></div>
+
+    <!-- 아래: 조작 막대 -->
+    <div class="space-panel space-controls">
+      <button type="button" id="btn-play">⏸ 멈춤</button>
+      <label class="speed">속도
+        <input type="range" id="speed-range" min="0" max="100" value="50" aria-label="시간 속도">
+        <span id="speed-label">1.0배</span>
+      </label>
+      <label><input type="checkbox" id="chk-orbits" checked> 궤도</label>
+      <label><input type="checkbox" id="chk-labels" checked> 이름</label>
+      <button type="button" id="btn-home">🔭 전체 보기</button>
+    </div>
+
+    <p class="space-hint">🖱️ 드래그: 돌려 보기 · 휠: 확대/축소 · 행성 클릭: 자세히 보기<br>
+      <small>크기·거리·속도는 한눈에 보기 좋게 줄였어요. (정보 창의 숫자는 실제 값)</small></p>
+
+    <!-- Three.js를 못 불러왔을 때 -->
+    <div class="space-fallback" id="space-fallback" hidden>
+      <p>🛰️ 3D 우주를 불러오지 못했어요.<br>이 페이지는 Three.js를 인터넷에서 불러오기 때문에 인터넷 연결이 필요해요.</p>
+    </div>
+  </div>
+
+  <!-- Three.js (r147: 더블클릭으로 열어도 작동하는 일반 스크립트 버전) -->
+  <script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/controls/OrbitControls.js"></script>
+
+  <!-- 행성 문제 (정보 창의 "문제 풀기" 버튼에서 씀) -->
+  <script src="js/planet-quiz-data.js"></script>
+  <script src="js/quiz-modal.js"></script>
+
+  <script src="js/solar-3d.js"></script>
+</body>
+</html>
